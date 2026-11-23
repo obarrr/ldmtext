@@ -390,7 +390,7 @@ Alma 8:15 regocijate (regocíjate) (regocíjate en 1886)
 Alma 8:15 proque (porque) (porque en 1886)
 Alma 8:17 juicos (juicios) (juicios en 1886, pages_1886/page_0274.png) (misma familia que Alma 4:3 juicos, instancia distinta)
 Alma 8:18 cuidad (ciudad) (ciudad en 1886, pages_1886/page_0274.png -- ERROR EXCLUSIVO DE 1920; "cuidad" es palabra real (imperativo de "cuidar"), por lo que no lo detecta un corrector ortográfico, pero el contexto exige "ciudad"; NOTA para auditoría futura: la misma transposición "ciudad"→"cuidad" parece repetirse en varios otros lugares de librodm.txt sin verificar aún contra imagen -- grep -n "\bcuidad\b" localiza candidatos en líneas ~8563, 9781, 17071, 19568, 31322)
-Alma 8:21 Ysucedió (Y sucedió) (Y sucedió, dos palabras, en 1886, pages_1886/page_0274.png; confirmado a zoom en alta resolución (pages_1920/page_0281.png) -- fusión de palabras genuina sin espacio, tipo limpio, no un espacio reducido -- ERROR EXCLUSIVO DE 1920, mismo patrón que Helamán 16:23 "ápesar")
+Alma 8:21 Ysucedió (Y sucedió) (Y sucedió, dos palabras, en 1886, pages_1886/page_0274.png; confirmado a zoom en alta resolución (pages_1920/page_0281.png) -- fusión de palabras genuina sin espacio, tipo limpio, no un espacio reducido -- ERROR EXCLUSIVO DE 1920, mismo patrón que Helamán 16:23 "ápesar") NOTA (2026-11-21): NO ES ERROR -- el editor confirma en la imagen que hay espacio (estrecho) entre "Y" y "sucedió", mayor que el espaciado entre letras de "sucedió"; la transcripción ("Y sucedió") es correcta.
 Alma 8:31 puder (poder) (poder en 1886)
 Alma 9:7 atrvidamente (atrevidamente) (atrevidamente en 1886)
 Alma 9:7 interpidez (intrepidez) (intrepidez en 1886)
