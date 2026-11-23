@@ -10878,3 +10878,22 @@ instead:
   log entry noted; viewer rebuilt). Backups in workspace/ dated
   20261115*/20261117*. Next: sheet row 678 (Mosíah 25:18); items
   678-697 already shown to the editor.
+
+
+- **2026-11-19/22**: 1946 review, step (2), Mosíah 25:18 through Alma
+  12:16: done went from 288 to 376 of 1,167. "reescribe": Alma 1:1 ("militado la buena
+  milicia"), Alma 7:3 "estabáis" 2x ("os halle sin culpa", "no veros
+  en el terrible dilema"), Alma 12:9 "sondados" ("son puestos bajo un
+  mandamiento estricto"). "igual que 1920": Alma 3:2 "destruídos",
+  3:19 "vieseis", 5:37 "ingreídos". Alma 4:6: 1946 "orgullecerse"
+  (like 1886, not "enorgullecerse"). Alma 7:6: 1946 "no hayáis puesto
+  vuestros corazones". Alma 10:28: 1946 prints the repeated sentence
+  once (the first, "en contra de nuestra ley"). Alma 11 notes q-y:
+  1946 prints them once, order "z, q, y, r-x, 2a"; note w = "Véase k,
+  2 Nefi 31:21" (confirms the 1879 "k"). Alma 8:21 "Ysucedió": the
+  editor sees a narrow but real space in 1920 -> not an error; log
+  line 393 and row 800 kept with a NOTA (P = "igual que 1920").
+  Backups: workspace/errores_1920_revision_backup_2026111[9]*/2026112*,
+  workspace/errors in 1920_backup_20261121.txt. Next: sheet row 851
+  (Alma 12:22); items 851-862 already shown to the editor, saved in
+  workspace/1946_pending_batch.md.

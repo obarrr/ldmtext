@@ -147,10 +147,15 @@ state — earlier entries may have been reversed.
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
   -mente, grafía de época, circum-, are all corrige todos). NEXT: step
   (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,167 rows, 288 done (through Mosíah 25:15, 2026-11-17),
-  next is sheet row 678 (Mosíah 25:18 "heho"; the 8 items Mosíah
-  25:18-27:22, rows 678-697, were shown to the editor on 2026-11-17
-  and await answers). 2026-11-17: Mosíah 25:11 "aimas" restored in
+  book order: 1,167 rows, 376 done (through Alma 12:16, 2026-11-22),
+  next is sheet row 851 (Alma 12:22 "peridido"; the 8 items Alma
+  12:22-13:2, rows 851-862, were shown to the editor on 2026-11-22
+  and await answers -- the exact list as shown is saved in
+  `workspace/1946_pending_batch.md`; show it again from there at the
+  start of a new chat, and overwrite that file each time a new batch
+  is shown). 2026-11-21: Alma 8:21 "Ysucedió" ruled NOT an error by
+  the editor (narrow but real space; transcription correct); log line
+  393 and row 800 kept with a NOTA, P = "igual que 1920". 2026-11-17: Mosíah 25:11 "aimas" restored in
   librodm.txt (the transcription had silently printed "almas"; viewer
   rebuilt); log line for Mosíah 23:29 "posesion (posesión)" fixed. On 2026-11-15 two rows were added at
   the editor's request: Alma 40:15 and 40:20 "ascención" (rows 1140
