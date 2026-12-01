@@ -10897,3 +10897,29 @@ instead:
   workspace/errors in 1920_backup_20261121.txt. Next: sheet row 851
   (Alma 12:22); items 851-862 already shown to the editor, saved in
   workspace/1946_pending_batch.md.
+
+- **2026-11-25/26**: 1946 review, step (2), Alma 12:22 through Alma
+  32:27: done went from 376 to 479 of 1,168. "reescribe": Alma 18:36
+  and 30:44 notes w/z (1946 drops the "Copias de las planchas de
+  bronce" gloss; 30:44 reads "Véase a 1 Nefi 3:3, Alma 63:12"), Alma
+  31:32 "consolorás"/"conolarás" ("consuela tú" 2x), Alma 32:27
+  "experemintar" (whole phrase rewritten). "no informa" (accent on
+  "a", not asked): Alma 15:17 (1946 also omits "ya"), 22:21. Alma
+  19:22 "espadav": 1946, 1886 and 1879 all lack 1920's repeated "con
+  él, sacó su espada" (compositor's dittography); log line 452 and
+  row 923 rewritten at the editor's ruling -> _cleaned: revert to 1886
+  "y cuando levantaba la espada para herirle"; P = "corregido".
+  Footnotes 1946 gives: Alma 16 w on "desigualdad" (16:16, where
+  librodm.txt already anchors 2048), 19 l "2d Alma 17:28", 19 m "2b
+  Alma 17:26", 22 t "Véase i Mosíah 16:7" on "aguijón", 23 u "2 Nefi
+  30:6", 25 u "Véase 2 Nefi 32:8", 31 i "Alma capítulos 39-42". 1946
+  "sumos sacerdotes" (Alma 13:9-10) recorded as "corregido". NEW
+  ERROR logged at the editor's ruling: Alma 32:26 "dije acera de la
+  fe" (pages_1920/page_0358.png; 1886 page_0350 "acerca"; 1946
+  "acerca"), log line 519, Errores row 1054; later rows renumbered,
+  column O +1 for old lines >= 519, Leyenda/validation/filter ranges
+  extended to row 2191. Backups: workspace/errores_1920_revision_
+  backup_20261125*/20261126*.xlsx, workspace/errors_in_1920_backup_
+  20261126.txt. Next: sheet row 1059 (Alma 32:37 "cerzca"); items
+  1059-1072 already shown to the editor, saved in
+  workspace/1946_pending_batch.md.

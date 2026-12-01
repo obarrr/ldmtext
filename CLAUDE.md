@@ -147,13 +147,23 @@ state — earlier entries may have been reversed.
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
   -mente, grafía de época, circum-, are all corrige todos). NEXT: step
   (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,167 rows, 435 done (through Alma 24:20, 2026-11-26),
-  next is sheet row 972 (Alma 24:22 "moror"; the 8 items Alma
-  24:22-25:17, rows 972-984, were shown to the editor on 2026-11-26
+  book order: 1,168 rows, 622 done (through Alma 56:14, 2026-11-30), next is sheet row 1313
+  (Alma 56:15 "con todo su fuerza"; the 9 rows Alma 56:15-56:53, rows
+  1313-1323, were shown to the editor on 2026-11-30
   and await answers -- the exact list as shown is saved in
   `workspace/1946_pending_batch.md`; show it again from there at the
   start of a new chat, and overwrite that file each time a new batch
-  is shown). 2026-11-21: Alma 8:21 "Ysucedió" ruled NOT an error by
+  is shown). 2026-11-26: Alma 32:26 "acera" (1946 "acerca") added at
+  the editor's ruling as log line 519 / Errores row 1054; later rows
+  renumbered, column O +1 for old lines >= 519, ranges extended to
+  row 2191. 2026-11-27: Alma 36:3 "Juventud" (capital J; 1886 and
+  1946 "juventud") added at the editor's ruling as log line 550 /
+  Errores row 1099; column O +1 for old lines >= 550, ranges extended
+  to row 2192. 2026-11-29: log line 620 "Alma 49:30 en parte." deleted
+  at the editor's ruling (a duplicate of line 622, Alma 49:3, with the
+  verse mistyped; neither 1920 nor 1886 has "en parte" in 49:30);
+  Errores row 1244 deleted, column O -1 for old lines > 620, ranges
+  back to row 2191. 2026-11-21: Alma 8:21 "Ysucedió" ruled NOT an error by
   the editor (narrow but real space; transcription correct); log line
   393 and row 800 kept with a NOTA, P = "igual que 1920". 2026-11-17: Mosíah 25:11 "aimas" restored in
   librodm.txt (the transcription had silently printed "almas"; viewer
@@ -184,7 +194,10 @@ state — earlier entries may have been reversed.
   ("reescribe"); it omits many footnotes (1 Nefi 13 e-h, 2 Nefi 14a,
   2 Nefi 27 g-h, Mosíah 9 i-j -> "no informa"), and can keep a
   footnote error (1 Nefi 4:9 "Covenios" -> "igual que 1920"); it cites
-  books with Arabic numerals (2 Nefi, 1 Crónicas). Kept 1920 forms
+  books with Arabic numerals (2 Nefi, 1 Crónicas); every chapter has a
+  brief summary (heading) that 1920 lacks -- useful as a cross-check
+  (Alma 52's says "Ammorón sucede a Amalickíah" although the verse 12
+  text keeps 1920's wrong "(Ammarón)"). Kept 1920 forms
   worth a _cleaned ruling: "ingert-" (1920 never "injert-"),
   "Nahum", "Eclesiastes", "Face", "toda clasa", Mosíah 9:1 "en todo en
   el idioma", Mosíah 18:2 "ascención", Mosíah 24:8 "ejecer". 1946 can
