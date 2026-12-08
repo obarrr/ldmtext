@@ -147,9 +147,9 @@ state — earlier entries may have been reversed.
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
   -mente, grafía de época, circum-, are all corrige todos). NEXT: step
   (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,168 rows, 622 done (through Alma 56:14, 2026-11-30), next is sheet row 1313
-  (Alma 56:15 "con todo su fuerza"; the 9 rows Alma 56:15-56:53, rows
-  1313-1323, were shown to the editor on 2026-11-30
+  book order: 1,168 rows, 682 done (through Helamán 1:31, 2026-12-07), next is sheet row 1421
+  (Helamán 2:11 "pueidron"; the 8 rows 1421-1433, Helamán 2:11 to 4:3,
+  were shown to the editor on 2026-12-07
   and await answers -- the exact list as shown is saved in
   `workspace/1946_pending_batch.md`; show it again from there at the
   start of a new chat, and overwrite that file each time a new batch
