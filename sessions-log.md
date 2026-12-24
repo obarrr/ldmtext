@@ -10923,3 +10923,37 @@ instead:
   20261126.txt. Next: sheet row 1059 (Alma 32:37 "cerzca"); items
   1059-1072 already shown to the editor, saved in
   workspace/1946_pending_batch.md.
+
+- **2026-11-27 to 2026-12-24**: 1946 review, step (2), Alma 32:37
+  through the end of Helamán: done went from 479 to 792 of 1,168 (next
+  is sheet row 1595, III Nefi 1:3). NEW ERROR logged at the editor's
+  ruling: Alma 36:3 "Juventud" (capital J; 1886 page_0360 and 1946
+  "juventud"; 1920 has "juventud" 6 other times), log line 550,
+  Errores row 1099. Log line 620 "Alma 49:30 en parte." deleted at
+  the editor's ruling (a duplicate of line 622, Alma 49:3; neither
+  1920 nor 1886 has "en parte" in 49:30); Errores row 1244 deleted;
+  column O renumbered both times, ranges end at row 2191. Findings:
+  every 1946 chapter has a short summary that 1920 lacks (Alma 52's
+  says "Ammorón sucede a Amalickíah", yet 52:12 keeps "(Ammarón)");
+  1946 puts the section titles before the chapter number (Helamán 7
+  "Profecía de Nefi", Helamán 13 "Profecía de Samuel... Capítulos 13
+  al 15 inclusive"), as 1886/1879 do; it often writes ordinal years
+  as cardinals ("cuarenta y ocho", "setenta y tres", "setenta y
+  seis" -> reescribe) and rewords freely (Alma 60:34 "quisiera que
+  obedecieseis", Helamán 12:25 "Y quisiera que se salvasen", 13:39
+  "ojalá que escuchaseis", 15:8 "en la cosa que los ha hecho
+  libres"); it replaces some footnotes (Helamán 8i -> "Véase Doctrinas
+  y Convenios 84:11-13", 11g -> "Véase p, Alma 46:17") and fixes
+  others (Helamán 14 o printed once, v "1 Nefi 19:11", 2a "3 Nefi
+  23:7-13"). Kept 1920 forms ("igual que 1920"): "ascención"
+  (Alma 40:15, 40:20), "intérvalo" (Alma 40:21), "habíendose",
+  "satisfaceré", "javalina", "Antipárah", Alma 57:12 note j
+  ("Véase l, versículo 18", still the wrong note), Alma 59:9 "se
+  mandaría hombres", 63:4 "cuatro cientos", 63:10 "abordo",
+  Helamán 1:20 "los que los opusieron" (still no "se"), 5:19 note s
+  "n, Jacob 7:24", 16:15 "depender sólo en". Rows on the missing
+  accent of "a" filled "no informa" without asking. Backups:
+  workspace/errores_1920_revision_backup_202611[27-30]*/202612*.xlsx,
+  workspace/errors_in_1920_backup_20261127.txt and _20261129.txt.
+  Items 1595-1605 (III Nefi 1:3-1:18) already shown to the editor,
+  saved in workspace/1946_pending_batch.md.

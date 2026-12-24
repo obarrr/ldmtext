@@ -131,7 +131,7 @@ state — earlier entries may have been reversed.
   `errors in 1920.txt`) and the open "empieze" pptext question. Later,
   possibly: `librodm_modern.txt` built on `_cleaned`. Chapter emailing
   (Session F) continues independently.
-- **1946 review -- where we are (updated 2026-11-15)**: the editor is
+- **1946 review -- where we are (updated 2026-12-24)**: the editor is
   checking every logged error against their printed 1946 Libro de
   Mormón (no 1946 scan in the repo; the editor reads it and reports).
   Plan: (1) Familias tab first -- for each FAMILIA, Claude gives ~5
@@ -147,9 +147,9 @@ state — earlier entries may have been reversed.
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
   -mente, grafía de época, circum-, are all corrige todos). NEXT: step
   (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,168 rows, 682 done (through Helamán 1:31, 2026-12-07), next is sheet row 1421
-  (Helamán 2:11 "pueidron"; the 8 rows 1421-1433, Helamán 2:11 to 4:3,
-  were shown to the editor on 2026-12-07
+  book order: 1,168 rows, 792 done (through the end of Helamán, 2026-12-24), next is sheet row 1595
+  (III Nefi 1:3 "análes"; the 8 rows 1595-1605, III Nefi 1:3 to 1:18,
+  were shown to the editor on 2026-12-24
   and await answers -- the exact list as shown is saved in
   `workspace/1946_pending_batch.md`; show it again from there at the
   start of a new chat, and overwrite that file each time a new batch
