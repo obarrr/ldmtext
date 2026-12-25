@@ -10957,3 +10957,14 @@ instead:
   workspace/errors_in_1920_backup_20261127.txt and _20261129.txt.
   Items 1595-1605 (III Nefi 1:3-1:18) already shown to the editor,
   saved in workspace/1946_pending_batch.md.
+
+- **2026-12-24 (cont.)**: 1946 review, III Nefi 1:3 through 7:16:
+  done went from 792 to 852 of 1,168. Next: sheet row 1682 (III Nefi
+  9:9 "presenca"); items 1682-1688 (III Nefi 9:9-10:9) already shown
+  to the editor, saved in workspace/1946_pending_batch.md. 1946 rewrites
+  III Nefi 4:1 notes b/c ("Norte/Sur América" -> "Véase n/p, Alma
+  46:17"), drops 5:13 note j, fixes notes 1n ("Véase c, Mosíah
+  15:3"), 3r ("c Alma 48:8") and 5g ("Mormón", "5:9, 12, 13").
+  Reescribe: 6:13 "retaliar" -> "sin volver a injuriar", 7:12
+  "alagados" -> "porque los halagó contándoles". The "vient-"
+  numbers (5:7-8, 6:9-10) are all "veinti-" in 1946.

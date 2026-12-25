@@ -147,8 +147,8 @@ state — earlier entries may have been reversed.
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
   -mente, grafía de época, circum-, are all corrige todos). NEXT: step
   (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,168 rows, 792 done (through the end of Helamán, 2026-12-24), next is sheet row 1595
-  (III Nefi 1:3 "análes"; the 8 rows 1595-1605, III Nefi 1:3 to 1:18,
+  book order: 1,168 rows, 852 done (through III Nefi 7:16, plus 10:9 note f "a las", 2026-12-24), next is sheet row 1682
+  (III Nefi 9:9 "presenca"; the 7 rows 1682-1688, III Nefi 9:9 to 10:9,
   were shown to the editor on 2026-12-24
   and await answers -- the exact list as shown is saved in
   `workspace/1946_pending_batch.md`; show it again from there at the
