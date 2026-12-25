@@ -10959,11 +10959,11 @@ instead:
   saved in workspace/1946_pending_batch.md.
 
 - **2026-12-24 (cont.)**: 1946 review, III Nefi 1:3 through 7:16:
-  done went from 792 to 852 of 1,168. Next: sheet row 1682 (III Nefi
-  9:9 "presenca"); items 1682-1688 (III Nefi 9:9-10:9) already shown
-  to the editor, saved in workspace/1946_pending_batch.md. 1946 rewrites
+  done went from 792 to 883 of 1,168 (through III Nefi 15:1). Next:
+  sheet row 1731 (III Nefi 15:2 "habían algunos"); items 1731-1743
+  (III Nefi 15:2-15:24) already shown to the editor, saved in workspace/1946_pending_batch.md. 1946 rewrites
   III Nefi 4:1 notes b/c ("Norte/Sur América" -> "Véase n/p, Alma
-  46:17"), drops 5:13 note j, fixes notes 1n ("Véase c, Mosíah
+  46:17"), drops 5:13 note j, replaces 10f with "3 Nefi 8:19-23", fixes notes 1n ("Véase c, Mosíah
   15:3"), 3r ("c Alma 48:8") and 5g ("Mormón", "5:9, 12, 13").
   Reescribe: 6:13 "retaliar" -> "sin volver a injuriar", 7:12
   "alagados" -> "porque los halagó contándoles". The "vient-"
