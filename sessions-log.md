@@ -10959,9 +10959,9 @@ instead:
   saved in workspace/1946_pending_batch.md.
 
 - **2026-12-24 (cont.)**: 1946 review, III Nefi 1:3 through 7:16:
-  done went from 792 to 941 of 1,168 (through III Nefi 23:6, except
-  row 1798, 20:40). Next: row 1798, then items 1825-1834 (III Nefi
-  24:1-26:8), already shown to the editor, saved in workspace/1946_pending_batch.md. 1946 rewrites
+  done went from 792 to 974 of 1,168 (through the end of III Nefi, 30:2).
+  Next: sheet row 1874 (IV Nefi 1:1 "trienta"); items 1874-1883
+  (IV Nefi 1:1-1:12) already shown to the editor, saved in workspace/1946_pending_batch.md. 1946 rewrites
   III Nefi 4:1 notes b/c ("Norte/Sur América" -> "Véase n/p, Alma
   46:17"), drops 5:13 note j, replaces 10f with "3 Nefi 8:19-23", fixes notes 1n ("Véase c, Mosíah
   15:3"), 15m ("Véase 2 Nefi 31:20"), adds the note 16t missing in 1920 ("3 Nefi 20:27, 28"), 3r ("c Alma 48:8") and 5g ("Mormón", "5:9, 12, 13").

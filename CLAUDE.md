@@ -147,9 +147,9 @@ state — earlier entries may have been reversed.
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
   -mente, grafía de época, circum-, are all corrige todos). NEXT: step
   (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,168 rows, 941 done (through III Nefi 23:6 except row 1798, 2026-12-25), next is sheet row 1798
-  (III Nefi 20:40 "¡Cuán hermosos", asked where 1946 closes it; then the 8 rows 1825-1834, III Nefi 24:1 to 26:8,
-  were shown to the editor on 2026-12-25
+  book order: 1,168 rows, 974 done (through III Nefi 30:2, end of III Nefi, 2026-12-26), next is sheet row 1874
+  (IV Nefi 1:1 "trienta"; the 8 rows 1874-1883, IV Nefi 1:1 to 1:12,
+  were shown to the editor on 2026-12-26
   and await answers -- the exact list as shown is saved in
   `workspace/1946_pending_batch.md`; show it again from there at the
   start of a new chat, and overwrite that file each time a new batch
