@@ -10978,3 +10978,38 @@ instead:
   Reescribe: 6:13 "retaliar" -> "sin volver a injuriar", 7:12
   "alagados" -> "porque los halagó contándoles". The "vient-"
   numbers (5:7-8, 6:9-10) are all "veinti-" in 1946.
+
+- **2026-12-30**: Item 7, blind random sample of footnotes and front
+  matter (item 6 had sampled body lines only). workspace/item7_sample.py
+  (seed 1920): 30 random footnote pages (252 notes, 5,848 chars) and 40
+  front-matter lines (1,287 chars), read blind from the images, scored by
+  workspace/item7_score.py. 0 transcription errors: all 21 footnote
+  differences were silently-normalized separator marks or tiny
+  superscript letters misread by the reader (zoom and target content
+  confirm the transcription); the front-matter differences were crop
+  artifacts and one TOC leader dot. Combined with item 6: 0 errors in
+  18,521 sampled characters, 95% upper bound ~0.016%. Full record in
+  workspace/proofread-1920.md "Item 7".
+
+- **2026-12-30**: FROZE the transcription. `librodm.txt` copied
+  byte-for-byte to `librodm_transcribed.txt` (33,097 lines, SHA-256
+  36fb5508583ede4e9595d7dce484ab2131003269df0f9a6e358deea412164f1b) and
+  `librodm_foot.txt` to `librodm_foot_transcribed.txt` (SHA-256
+  df3b26bf525b89566ff9cc735108a3c834b6be58797406ac01234ff2f0710257) --
+  the Block 1 file is frozen too because the printed footnote letters
+  ("Véase c") live only there; Block 2 in librodm.txt has them resolved
+  to numbers. The `_transcribed` files are never edited; a later genuine
+  transcription fix goes into librodm.txt, then a re-copy with the
+  editor's OK, a new hash and a note. Next: step (3) of the 1946 review
+  (Gutenberg/modern decisions), then `librodm_cleaned.txt` built from
+  `librodm_transcribed.txt`. Updated CLAUDE.md (Current Progress,
+  folder layout), workspace/error_table_20260909.md (two-version plan)
+  and workspace/proofread-1920.md.
+
+- **2026-12-30**: .gitignore changed from ignoring all of workspace/ to
+  workspace/* with exceptions !workspace/*.md and !workspace/*.py, so
+  the decision records (proofread-1920.md, error_table_20260909.md,
+  1946_pending_batch.md, diff1920ocr-trans.md, the pptext review and the
+  permitted-words audit) and ~30 check scripts are now in git. The
+  outdated "libro_de_mormon_rules - Copy.md" stays ignored; subfolders,
+  crops, OCR output and backups stay local.

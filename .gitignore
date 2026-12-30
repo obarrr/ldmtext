@@ -18,5 +18,11 @@ Thumbs.db
 # local Claude Code settings (machine-specific)
 .claude/settings.local.json
 
-# scratch workspace (drafts, fn_check files, reference corpora, reports)
-workspace/
+# scratch workspace (drafts, fn_check files, reference corpora, reports).
+# Everything is ignored EXCEPT the decision records (*.md) and the one-off
+# check scripts (*.py), tracked since 2026-12-30. Subfolders (crops, OCR
+# output, sample sheets) and backups stay local.
+workspace/*
+!workspace/*.md
+!workspace/*.py
+workspace/libro_de_mormon_rules - Copy.md

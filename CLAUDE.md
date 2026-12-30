@@ -25,12 +25,17 @@ libro_de_mormon_1920/
 ├── chapter_map.csv            book/chapter to file-page lookup (all 3 editions)
 ├── librodm.txt                primary output: body text + Block 2 footnotes
 ├── librodm_foot.txt           Block 1 (chapter+letter) footnotes output
+├── librodm_transcribed.txt    FROZEN 2026-12-30: copy of librodm.txt, faithful
+│                               to the 1920 image (never edit; see Current Progress)
+├── librodm_foot_transcribed.txt FROZEN 2026-12-30: copy of librodm_foot.txt
 ├── permitted words.txt        pptext good-words list
 ├── errors in 1920.txt         documented 1920 original errors
 ├── pages/                     completed page transcriptions (page_437.txt …)
 ├── viewer/                    manual-check viewer app (see Script Reference:
 │                               build_viewer_data.py) — open viewer/index.html
 ├── workspace/                 temporary drafts, fn_check files, test files
+│                               (git tracks only its *.md records and *.py
+│                               check scripts, since 2026-12-30; the rest is local)
 ├── pages_1920/                pre-rasterized 1920 PNGs: page_0001.png …
 ├── pages_1879/                pre-rasterized 1879 PNGs
 ├── pages_1886/                pre-rasterized 1886 PNGs
@@ -98,31 +103,32 @@ NNN often doesn't repeat "page NNN" in its own header. If a page has
 more than one matching entry, the latest date is the current, correct
 state — earlier entries may have been reversed.
 
-- **2026-10-16/17**: Final verification checks before freezing
-  `librodm.txt` as `librodm_transcribed.txt` -- ALL SIX DONE. Full
-  record, tools and every editor ruling: `workspace/proofread-1920.md`
-  ("Current Progress" at the top, items 2-6 at the end).
-  (1) three-way OCR (done 2026-10-11). (2) footnote accent sweep:
-  FAMILIA entries Mosíah/Véase/Versículos/Éxodo recounted image by
-  image. (3) every accent/punctuation log entry re-checked on contact
-  sheets (335 entries): 4 overturned (Mormón 3:14, III Nefi 6:12,
-  Mosíah 2:9, 2 Nefi 32:3). (4) accent-variant and single-occurrence
-  word scans: 3 transcription fixes, ~25 misprints newly logged, new
-  FAMILIA entries "grafía de época" and "zelo". (5) footnotes: all
-  2,194 Block 2 cross-references verified, plus a comparison with the
-  1879 Pratt notes (OCR, then image checks): 4 transcription fixes
-  (III Nefi 14b, Mormón 4k, Jacob 4i/4j swap), 6 footnote errors
-  logged. (6) blind random sample, 200 lines / 11,386 characters:
-  0 letter/accent/punctuation errors, 1 spacing slip (fixed) -- 95%
-  upper bound ~0.03% for the Project Gutenberg submission.
-  Lesson saved to memory: italic footnote i/j are told apart by tail
-  direction (i right, j left).
+- **2026-12-30**: FROZE `librodm.txt` as `librodm_transcribed.txt`
+  (and `librodm_foot.txt` as `librodm_foot_transcribed.txt`, since the
+  printed footnote letters such as "Véase c" exist only in the Block 1
+  file). Byte-for-byte copies; SHA-256 at freeze time:
+  librodm_transcribed.txt 36fb5508583ede4e9595d7dce484ab2131003269df0f9a6e358deea412164f1b
+  (33,097 lines), librodm_foot_transcribed.txt
+  df3b26bf525b89566ff9cc735108a3c834b6be58797406ac01234ff2f0710257.
+  Basis: all seven final verification checks done (record in
+  `workspace/proofread-1920.md`; summary in `sessions-log.md`
+  2026-10-16/17 and 2026-12-30): three-way OCR, footnote accent sweep,
+  log re-check, variant scans, cross-reference audit + 1879 comparison,
+  and blind samples of body, footnotes and front matter (0 errors in
+  18,521 sampled chars, 95% upper bound ~0.016%).
+  **Rule from now on**: the `_transcribed` files are never edited. If a
+  genuine transcription error is ever found later, fix it in
+  `librodm.txt` (and the page file), then re-copy to
+  `librodm_transcribed.txt` with the editor's OK and record the new
+  hash and the reason here and in `sessions-log.md`. `librodm.txt`
+  stays the working copy the viewer and scripts read.
 
-- **Next step**: freeze `librodm.txt` as `librodm_transcribed.txt`
-  (after the editor commits), then start `librodm_cleaned.txt`. The
-  plan, the editor's philosophy and the list of every place decisions
-  are recorded: `workspace/error_table_20260909.md` (section "Where to
-  look when building `_cleaned`"). Working file: `errores_1920_revision.xlsx`
+- **Next step**: start `librodm_cleaned.txt`, built from
+  `librodm_transcribed.txt`, after step (3) of the 1946 review below
+  (the Gutenberg and modern decisions). The plan, the editor's
+  philosophy and the list of every place decisions are recorded:
+  `workspace/error_table_20260909.md` (section "Where to look when
+  building `_cleaned`"). Working file: `errores_1920_revision.xlsx`
   (one row per logged error in book order; the editor is filling in the
   1946 edition's readings and the Gutenberg/modern decisions -- do not
   regenerate it without `--merge <current file>`, which carries the
@@ -209,7 +215,7 @@ state — earlier entries may have been reversed.
   cells involved.
 - **Completed pages**: All of it -- book pages 1-631 plus front matter,
   transcribed, manually proofread (2026-10-10) and fully verified
-  (2026-10-17).
+  (2026-10-17); frozen as `librodm_transcribed.txt` 2026-12-30.
 
 ## Script Reference
 - `build_viewer_data.py NNN [NNN ...]` / `build_viewer_data.py --all` —
