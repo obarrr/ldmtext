@@ -147,8 +147,8 @@ state — earlier entries may have been reversed.
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
   -mente, grafía de época, circum-, are all corrige todos). NEXT: step
   (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,168 rows, 1,047 done (through Éther 1:3, plus row 2010, 2026-12-28), next is sheet row 2002
-  (Éther 1:37 "tambíen"; the 8 rows 2002-2013, Éther 1:37 to 2:24,
+  book order: 1,167 rows, 1,120 done (through Éther 12:25, 2026-12-30), next is sheet row 2118
+  (Éther 12:26 "en sufficiente"; the 8 rows 2118-2136, Éther 12:26 to 14:16,
   were shown to the editor on 2026-12-26
   and await answers -- the exact list as shown is saved in
   `workspace/1946_pending_batch.md`; show it again from there at the
@@ -163,7 +163,11 @@ state — earlier entries may have been reversed.
   at the editor's ruling (a duplicate of line 622, Alma 49:3, with the
   verse mistyped; neither 1920 nor 1886 has "en parte" in 49:30);
   Errores row 1244 deleted, column O -1 for old lines > 620, ranges
-  back to row 2191. 2026-11-21: Alma 8:21 "Ysucedió" ruled NOT an error by
+  back to row 2191. 2026-12-30: Éther 12:6 "no, disputéis" ruled a speck, not a comma, by the
+  editor: "no disputéis" restored in librodm.txt and pages/page_603.txt
+  (viewer rebuilt); log line 1226 and Errores row 2111 deleted, column A
+  renumbered, column O -1 for old lines > 1226, ranges back to row 2190.
+  2026-11-21: Alma 8:21 "Ysucedió" ruled NOT an error by
   the editor (narrow but real space; transcription correct); log line
   393 and row 800 kept with a NOTA, P = "igual que 1920". 2026-11-17: Mosíah 25:11 "aimas" restored in
   librodm.txt (the transcription had silently printed "almas"; viewer

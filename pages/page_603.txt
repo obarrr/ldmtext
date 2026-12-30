@@ -16,7 +16,7 @@ lleve á glorificar á Dios.
 cosas, las que no creyeron, porque no las veían.
 6. Y ahora, yo Moroni, quiero hablar algo sobre estas cosas.
 Quiero mostrar al mundo que la fe consiste en la esperanza de
-una cosa que no se ve; por tanto, no, disputéis sobre las cosas
+una cosa que no se ve; por tanto, no disputéis sobre las cosas
 que no véis, porque vosotros no recibís el testimonio hasta
 cuando vuestra fe ha sido puesta á prueba;
 7. Porque fué por la fe, por la que Cristo se mostró á nuestros
@@ -76,6 +76,9 @@ disputeis sobre las cosas que no veis" with NO comma after "no", and
 the modern edition ("no contendáis porque no veis") has none either —
 a 1920-only spurious comma. Logged in errors in 1920.txt (Éther 12:6);
 text kept as printed.
+2026-12-30: REVERSED by the editor -- the mark after "no" is a stray
+speck, not a comma (print defect). Text corrected to "no disputéis" in
+this file and in librodm.txt; viewer rebuilt.
 v.6 a faint speck sits between "no" and "véis" ("que no véis"); Google
 OCR is silent on it, so it is treated as stray scan debris per rule 36
 and not transcribed.
