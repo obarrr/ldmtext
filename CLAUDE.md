@@ -131,7 +131,7 @@ state — earlier entries may have been reversed.
   `errors in 1920.txt`) and the open "empieze" pptext question. Later,
   possibly: `librodm_modern.txt` built on `_cleaned`. Chapter emailing
   (Session F) continues independently.
-- **1946 review -- where we are (updated 2026-12-24)**: the editor is
+- **1946 review -- where we are (updated 2026-12-30)**: the editor is
   checking every logged error against their printed 1946 Libro de
   Mormón (no 1946 scan in the repo; the editor reads it and reports).
   Plan: (1) Familias tab first -- for each FAMILIA, Claude gives ~5
@@ -145,15 +145,13 @@ state — earlier entries may have been reversed.
   **Done = Familias column E filled; Errores column P filled.**
   Status: FAMILIAS TAB DONE -- all 34 families have column E filled
   (2026-10-24; the last five, "j por g", "todas los", adverbios en
-  -mente, grafía de época, circum-, are all corrige todos). NEXT: step
-  (2), the single-error rows on the Errores tab (column L empty), in
-  book order: 1,167 rows, 1,120 done (through Éther 12:25, 2026-12-30), next is sheet row 2118
-  (Éther 12:26 "en sufficiente"; the 8 rows 2118-2136, Éther 12:26 to 14:16,
-  were shown to the editor on 2026-12-26
-  and await answers -- the exact list as shown is saved in
-  `workspace/1946_pending_batch.md`; show it again from there at the
-  start of a new chat, and overwrite that file each time a new batch
-  is shown). 2026-11-26: Alma 32:26 "acera" (1946 "acerca") added at
+  -mente, grafía de época, circum-, are all corrige todos). STEP (2) DONE 2026-12-30: all 1,167 single-error rows on the
+  Errores tab have column P filled (995 corregido, 81 reescribe, 50
+  igual que 1920, 24 no informa, 16 no encontrado, 1 no aplica). NEXT:
+  step (3), the Gutenberg and modern decisions (Errores R/S, Familias
+  G/H) -- the editor decides; ask how they want to proceed before
+  starting. `workspace/1946_pending_batch.md` holds only the record of
+  the last batch (Moroni 8:22-10:27). 2026-11-26: Alma 32:26 "acera" (1946 "acerca") added at
   the editor's ruling as log line 519 / Errores row 1054; later rows
   renumbered, column O +1 for old lines >= 519, ranges extended to
   row 2191. 2026-11-27: Alma 36:3 "Juventud" (capital J; 1886 and

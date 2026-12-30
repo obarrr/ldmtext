@@ -10959,13 +10959,19 @@ instead:
   saved in workspace/1946_pending_batch.md.
 
 - **2026-12-24 (cont.)**: 1946 review, III Nefi 1:3 through 7:16:
-  done went from 792 to 1,120 of 1,167 (through Éther 12:25). 2026-12-30:
+  done went from 792 to 1,167 of 1,167 -- STEP (2) COMPLETE (through Moroni
+  10:27, 2026-12-30; final tally 995 corregido, 81 reescribe, 50 igual
+  que 1920, 24 no informa, 16 no encontrado, 1 no aplica). The 16 "no
+  encontrado" rows are the front-matter index entries (1946 has no such
+  index). 2 Nefi 9:9 "esto es." (row 179, "no aplica"): editor checked
+  1946 ("esto es, ángeles de un diablo") and reconfirmed the 2026-09-30
+  print-defect ruling (comma missing most of its tail, neighbouring
+  characters also truncated); Q updated. 2026-12-30:
   Éther 12:6 "no, disputéis" ruled a speck by the editor -- text fixed
   to "no disputéis" (librodm.txt, pages/page_603.txt, viewer rebuilt),
   log line 1226 and Errores row 2111 deleted (row count 1,168 -> 1,167,
-  A renumbered, O -1 for old lines > 1226, ranges to row 2190). Next:
-  sheet row 2118 (Éther 12:26 "en sufficiente"); items 2118-2136
-  (Éther 12:26-14:16); Éther 10:30 confirmed "de su padre" (lowercase) already shown to the editor, saved in workspace/1946_pending_batch.md. 1946 rewrites
+  A renumbered, O -1 for old lines > 1226, ranges to row 2190). Next: step (3), Gutenberg/modern decisions
+  (Errores R/S, Familias G/H), at the editor's direction; Éther 10:30 confirmed "de su padre" (lowercase) already shown to the editor, saved in workspace/1946_pending_batch.md. 1946 rewrites
   III Nefi 4:1 notes b/c ("Norte/Sur América" -> "Véase n/p, Alma
   46:17"), drops 5:13 note j, replaces 10f with "3 Nefi 8:19-23", fixes notes 1n ("Véase c, Mosíah
   15:3"), 15m ("Véase 2 Nefi 31:20"), adds the note 16t missing in 1920 ("3 Nefi 20:27, 28"), 3r ("c Alma 48:8") and 5g ("Mormón", "5:9, 12, 13").
