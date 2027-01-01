@@ -123,6 +123,65 @@ state — earlier entries may have been reversed.
   hash and the reason here and in `sessions-log.md`. `librodm.txt`
   stays the working copy the viewer and scripts read.
 
+- **2026-12-30, step (3) groundwork**: 1886 vs 1920 collation done
+  (`workspace/c1886_report.md`). Logged at the editor's ruling: 18 new
+  single errors (Errores rows now 2,258, ranges to row 2259; log 1,295
+  lines) and the existential-"haber" family completed (74 instances,
+  70 rows). 1946 column done for the 18 (4 checked by the editor, 14
+  "no informa" -- 1886 suffices).
+  Automated language screening done (`workspace/screen_report.md`):
+  18 more rows/log entries (12 new instances + 6 that were only
+  mentioned inside other entries), plus Alma 13:27 "no demoráis"
+  and Helamán 13:38 "deferido" (CORDE note; editor: _cleaned
+  "diferido", R = corregir) (Errores now 2,278 rows, ranges to row
+  2279; log 1,316 lines). P: 14 "no informa", 5 "corregido" from the
+  editor's 1946 readings, Helamán 13:38 "igual que 1920" (1946 keeps
+  "deferido"). Mosíah 2:8
+  and Alma 5:47 "tambien" -> "tambíen" fixed in librodm.txt (a
+  transcription slip): librodm.txt now differs from the frozen
+  `_transcribed` in those 2 lines; re-copy `_transcribed` (new hash)
+  when this review ends. Names are left as printed (made uniform only
+  in _cleaned). Full manual language read under way (skill
+  `language-read`; record and next start in `workspace/language_read.md`;
+  batch 1 = 1 Nefi 1-13 done; 3 errors logged, Errores now 2,281 rows,
+  ranges to 2282, log 1,319 lines; batch 2 = 1 Nefi 14-22: 11 more
+  logged -- Errores 2,292 rows, ranges to 2293, log 1,330 lines; P empty
+  for the 14 rows of batches 1-2 except 1 Nefi 2:24; batch 3 = 2 Nefi
+  1-11: 6 single entries, 4 family instances and the new FAMILIA "tallar"
+  por "talar" (21 rows); batch 4 = 2 Nefi 12-27: 16 more logged --
+  Errores 2,339 rows, ranges to 2340, log 1,353 lines; editor: where
+  1886 = 1920 = 1946, lean to keep in _cleaned; batch 5 = 2 Nefi 28 -
+  Jacob 6: 26 more logged + new FAMILIA "como" sin tilde en
+  interrogativa indirecta (33 rows); batch 6 = Jacob 7 - Mosíah 6: 21
+  more; batch 7 = Mosíah 7-18: new FAMILIA "de que" sobrante (24 rows,
+  absorbing 3 singles) + 17 more, slip Mosíah 7:33 "Él" fixed (43 lines
+  differ from _transcribed); batch 8 = Mosíah 19-29: 22 more, slip
+  Mosíah 29:14 "iniquidad ." fixed (44 lines differ); batch 9 = Alma
+  1-9: 18 more + 3 "como" family instances; batch 10 = Alma 10-18: 9
+  more + 4 family instances, slips Alma 14:5 "fué", 17:10 colon and 8
+  run-on verse lines restored (54 lines differ); batch 11 = Alma
+  19-28: 16 more + 3 family instances, slip Alma 27:23 "ellos" (55 lines
+  differ); batch 12 = Alma 29-36: 26 more + new FAMILIA "quisiera/desearía que" + futuro
+  de subjuntivo (20 rows), slip Alma 30:53 "me [2421]apareció" (56 lines differ); batch 13 = Alma 37-45: 19 more + 4 family instances, zelo
+  family completed (10 uses, 9 "zelo-"; 1946 "c" in all; CORDE note) ; batch 14 = Alma 46-53: 20 more + 3 family
+  instances; batch 15 = Alma 54-61: 9 more + 1 family instance + new FAMILIA "intentar á" +
+  infinitivo (9 uses, 8 rows, absorbing 3 batch-14 singles; CORDE: attested 1548-1811); batch 16 =
+  Alma 62 - Helamán 7: 13 more + 11 family rows (4 como, 6 él, Helamán 5:32 "intentéis
+  más de") -- Errores 2,667 rows, ranges to 2668, log 1,563 lines, Familias 39; editor's
+  _cleaned leanings (rules to be discussed after the review): only
+  simple spelling/grammar fixes from 1946, never its rewordings; keep
+  1886=1920=1946 readings unless glaring; next: Helamán 8).
+  It exposed a blind spot in the three-way OCR check (missing words never
+  flagged): `workspace/word_gap_check.py` found 10 dropped words, all
+  restored in librodm.txt; batch 2 found 6 more slips (dropped colons /
+  accent, Google's habit) -- librodm.txt now differs from `_transcribed`
+  in 18 lines. Tesseract-only punctuation/accent review done
+  (2026-12-30; record in workspace/language_read.md): 5 punctuation
+  slips, 16 "El" -> "Él" and Alma 21:5 "¿Á qué" restored -- librodm.txt
+  now differs from `_transcribed` in 42 lines (+ 2 Nefi 11:7 "creación.", 20:14 "ó"), every one image-confirmed
+  by Claude; re-copy at the end of the review. Mosíah 11:12 "tan
+  elevada que,desde": editor ruled the mark a speck. Then
+  step (3) proper.
 - **Next step**: start `librodm_cleaned.txt`, built from
   `librodm_transcribed.txt`, after step (3) of the 1946 review below
   (the Gutenberg and modern decisions). The plan, the editor's

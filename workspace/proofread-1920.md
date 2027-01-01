@@ -11023,3 +11023,33 @@ With items 1-7 done, the editor ordered the freeze: `librodm.txt` ->
 `librodm_transcribed.txt` and `librodm_foot.txt` ->
 `librodm_foot_transcribed.txt`, byte-for-byte (hashes in CLAUDE.md).
 
+
+## Addendum 2026-12-30: missing-word blind spot in the three-way OCR check
+
+workspace/three_way_ocr.py aligned only one-for-one words, so a word
+missing from (or added to) the transcription was never flagged. Found
+during the language read (1 Nefi 10:2 "tenido, y también": "y" in the
+print and in Tesseract, absent from Google and the transcription).
+workspace/word_gap_check.py scans the whole body for 1-3-word gaps
+against Tesseract (with Google as a second opinion): 10 dropped words,
+all image-confirmed and restored in librodm.txt (list in
+workspace/language_read.md, batch 1). Nothing extra was found in the
+transcription. The freeze statistics (0 errors in 18,521 sampled
+characters) did not include these; librodm_transcribed.txt will be
+re-copied when the review ends.
+
+Further (same day): the language read found dropped COLONS and ACCENTS
+too (1 Nefi 20:20, 21:2, 21:10, 22:1; Jacob 5:4; Alma 18:28), restored.
+Google drops colons and accents; the earlier three-way check dismissed
+Tesseract-only accent readings as noise and never reported punctuation
+gaps. Tesseract-only punctuation gaps (131 ":", 80 ",", 10 ";", plus
+"?"/"." mostly superscript noise) still to be reviewed on the image.
+
+Review done 2026-12-30 (workspace/punct_gap_review.py,
+workspace/accent_gap_check.py; details in workspace/language_read.md):
+5 punctuation slips (1 Nefi 1:4, 2 Nefi 9:53, 2 Nefi 27:23, Mosíah 7:21,
+Éther 13:15) and 17 accent slips (16 "El" -> "Él", 2 Nefi 1:11 to Alma
+11:40; Alma 21:5 "¿Á qué") restored. í-accents (mí, sí) not scanned
+(Tesseract noise). In all, 40 lines of librodm.txt now differ from
+librodm_transcribed.txt, every change image-confirmed.
+

@@ -11013,3 +11013,317 @@ instead:
   permitted-words audit) and ~30 check scripts are now in git. The
   outdated "libro_de_mormon_rules - Copy.md" stays ignored; subfolders,
   crops, OCR output and backups stay local.
+
+- **2026-12-30**: Step (3) groundwork: whole-book 1886 vs 1920 collation
+  (workspace/c1886_extract.py, c1886_compare.py, c1886_triage.py; report
+  workspace/c1886_report.md). 1886 = OCR text layer of
+  "Libro_de_Mormon 1886.pdf". 99.4% aligned; 19,619 difference units
+  (15,204 accent-only spelling-reform, 1,758 punctuation, ~2,430
+  letter/word). 20 new 1920 misprints found (1886 correct, not in the
+  log; all confirmed on the 1920 image), plus ~45 unlisted instances of
+  the existential "haber" plural family. NOT yet logged -- awaiting the
+  editor's ruling.
+
+- **2026-12-30**: Logged the collation findings at the editor's ruling
+  (workspace/add_c1886_findings.py; backups ..._20261230r.xlsx and
+  "errors in 1920_backup_20261230b.txt"). 18 new single entries (Alma
+  40:26 withdrawn -- "trabajos ó obras ... malos" is grammatical; the
+  Helamán headnote "de os" was already line 722). Existential-"haber"
+  FAMILIA: 22 new instances added to its text (total 74); workbook rows
+  added for 51 verses (30 were listed in the entry without the book name
+  and never got rows). Workbook 2,189 -> 2,258 rows, ranges to row 2259;
+  log 1,277 -> 1,295 lines. Verified: every pre-existing row unchanged
+  and still pointing at the same log text. A first write left stale
+  values in shifted rows (openpyxl does not clear a cell given
+  value=None); restored from the backups and redone. P of the 18 new
+  rows awaits the editor's 1946 check.
+
+- **2026-12-30**: 1946 (editor), English (pg17.txt) and current Spanish
+  (churchofjesuschrist.org) checked for 4 of the 18 new rows: 2 Nefi 28:6
+  (1946 "mis preceptos", corregido), Alma 13:18 (1946 drops "fe",
+  reescribe), Alma 31:38 (1946 "que no fuesen absortas", reescribe), Alma
+  34:7 (1946 "os ha recordado", corregido). Written to P/Q/T (rows 291,
+  900, 1079, 1115; backup ..._20261230s.xlsx). Other 14 rows: P still
+  empty, awaiting the editor's word on marking them "no informa".
+
+- **2026-12-30**: At the editor's ruling, the other 14 new rows marked
+  P "no informa", Q "no consultado: 1886 correcto basta (errata con una
+  sola corrección posible)" (backup ..._20261230t.xlsx). Column P is
+  again filled for every single-error row (1,185). Next: step (3).
+
+- **2026-12-30**: Automated language screening of librodm_transcribed
+  (`workspace/screen_language.py`, `screen_filter.py`; report
+  `workspace/screen_report.md`). 246,947 tokens; ~4,100 raw hits
+  (spelling 3,436, near-twin 581, agreement 56, doubled 38), read by
+  hand and the shortlist checked against log, 1920 image and 1886. At
+  the editor's ruling, logged with `workspace/add_screen_findings.py`:
+  12 new instances (1 Nefi 9:1 esta planchas, 2 Nefi 18:6 los aguas,
+  Jarom 1:3 su oídos -- all three shared with 1886; tambíen Mosíah 2:8,
+  Alma 5:47, 11:46; segun Alma 11:3, 12:8; pais Alma 23:10; digoos Alma
+  12:23; sobrío Alma 37:47, 38:15) and own entries for 6 instances only
+  mentioned inside other entries (2 Nefi 9:40 mios, Mosíah 28:15 and
+  Alma 31:11 Séñor, Alma 4:1 sucedío, III Nefi 12:24/28 corazon). Alma
+  48:7 entry: "Alma 6:1" corrected to Alma 4:1. Log 1,314 lines;
+  Errores 2,276 rows (ranges to 2277); backups ..._20261230u.xlsx and
+  errors in 1920_backup_20261230c.txt. TRANSCRIPTION SLIP: Mosíah 2:8
+  and Alma 5:47 print "tambíen" (accent on the i) but were transcribed
+  "tambien"; fixed in librodm.txt (backup
+  workspace/librodm_backup_20261230.txt; viewer rebuilt; no page files
+  for those pages). `_transcribed` to be re-copied after this review
+  (editor's instruction). Names stay as printed until _cleaned (editor:
+  Alma 63:10 "Coriánton" not logged). Pending: Helamán 13:38 "deferido"
+  (CORDE; 1920 uses "demorar" for "procrastinate" in Alma 13:27, 34:33,
+  34:35) and new candidate Alma 13:27 "no demoráis" (1886 "no
+  pospongais").
+
+- **2026-12-30**: At the editor's ruling: Alma 13:27 "y no demoráis el
+  día" logged (image-confirmed; 1886 "no pospongais"; subjunctive
+  needed after "deseo ... que") as log line 458 / Errores row 920
+  (`workspace/add_alma13_27.py`; backups ..._20261230v.xlsx, errors in
+  1920_backup_20261230d.txt). 14 of the 18 screening rows marked P "no
+  informa". Empty P (for the 1946 check): 1 Nefi 9:1, 2 Nefi 18:6,
+  Jarom 1:3, Alma 13:27, Alma 37:47. CORDE results for "deferido"
+  (22 hits) and "diferido" (page 1 of 6) received from the editor and
+  classified in `workspace/screen_report.md`; ruling on Helamán 13:38
+  pending.
+
+- **2026-12-30**: At the editor's ruling, Helamán 13:38 "habéis deferido
+  el día de vuestra salvación" logged as an error with the CORDE note
+  (log line 877, Errores row 1636; `workspace/add_helaman13_38.py`;
+  backups ..._20261230w.xlsx, errors in 1920_backup_20261230e.txt).
+  Editor's decision: _cleaned "diferido" (the intention of the 1886
+  translators and the 1920 editor) -- R = corregir, reason in T.
+  1946 readings from the editor, P "corregido": 1 Nefi 9:1 "sobre estas
+  planchas", 2 Nefi 18:6 "las aguas", Jarom 1:3 "y la sordera de sus
+  oídos", Alma 13:27 "y no demoréis el día", Alma 37:47 "y sé sobrio".
+  Only Helamán 13:38 has P empty.
+
+- **2026-12-30**: 1946 keeps "deferido" in Helamán 13:38 (editor): P
+  "igual que 1920", Q "deferido" (row 1636; backup ..._20261230x.xlsx).
+  Every single-error row now has P filled. The editor chose a full
+  manual language read of librodm.txt next; no earlier pass was a
+  dedicated language read (the manual proofread compared text to image).
+
+- **2026-12-30**: Created skill `language-read` (.claude/skills/language-read/SKILL.md),
+  prep script `workspace/language_read_prep.py` and record
+  `workspace/language_read.md`. Batch 1 (1 Nefi 1-13) read: candidates
+  1 Nefi 2:24 "tu posteridad se rebelaren" and 3:31 "nuestros manos"
+  (1920-only, image-checked), plus 2:11 "contra de su padre" and the
+  future subjunctive in 4:15/10:11 for the editor's judgement -- not yet
+  logged. Transcription slip 1 Nefi 10:2 ("y" dropped) revealed that
+  three_way_ocr.py never flagged missing words; new
+  `workspace/word_gap_check.py` found 10 dropped words in the whole body
+  (1 Nefi 1:11, 10:2; 2 Nefi 1:31, 2:4, 4:26; Jacob 5:75; Mosíah 23:21,
+  24:9; Alma 1:12, 12:26), all image-confirmed and restored in
+  librodm.txt (backup workspace/librodm_backup_20261230b.txt; viewer
+  rebuilt). Addendum in workspace/proofread-1920.md.
+
+- **2026-12-30**: Batch 1 rulings (editor): logged 1 Nefi 2:11 "contra
+  de" (_cleaned "en contra de"; CORDE gave no hits either way), 2:24 "tu
+  posteridad se rebelaren" (_cleaned "se rebelare"), 3:31 "nuestros
+  manos" -- log lines 33/35/36, Errores rows 30/32/35, with the new
+  reusable `workspace/add_log_entries.py` (first run lost the quote marks
+  in the 1886 readings -- csv quoting; restored from backups
+  ..._20261230y.xlsx / errors in 1920_backup_20261230f.txt and rerun with
+  QUOTE_NONE; verified). Future subjunctive in a past frame about future
+  events ruled fine (1 Nefi 4:15, 10:11) -- recorded in the skill and in
+  memory.
+
+- **2026-12-30**: 1946 for 1 Nefi 2:24 "se rebelare" (P corregido, row 32).
+  Language read batch 2 (1 Nefi 14-22): 12 candidates (list in
+  workspace/language_read.md), not yet logged. Six more transcription
+  slips found and restored in librodm.txt (backup
+  workspace/librodm_backup_20261230c.txt; viewer rebuilt): 1 Nefi 20:20,
+  21:2, 21:10 (colons), 22:1 "mí", Jacob 5:4 and Alma 18:28 (colons).
+  `word_gap_check.py --punct` added (marks both OCRs read; 28 hits, mostly
+  specks). Tesseract-only punctuation gaps (~230) still to review.
+
+- **2026-12-30**: Batch 2 rulings: logged 11 entries (all candidates
+  except 18:24 run-on and 19:9 "el mundo"); log 1,330, Errores 2,292
+  (backups ..._20261230aa.xlsx, errors in 1920_backup_20261230g.txt).
+  Then, at the editor's request, reviewed the Tesseract-only gaps before
+  batch 3: new workspace/punct_gap_review.py and accent_gap_check.py.
+  Restored in librodm.txt (backups librodm_backup_20261230d/e.txt; viewer
+  rebuilt): 1 Nefi 1:4 "Pues, sucedió", 2 Nefi 9:53 "perecer; y", 2 Nefi
+  27:23 "milagros: y", Mosíah 7:21 "Porque ¿no", Éther 13:15 "sucedió,
+  que", Alma 21:5 "¿Á qué", and 16 "El" -> "Él" (2 Nefi 1:11, 2:2, 2:9,
+  2:21, 2:24, 5:19, 13:7, 23:9, 33:3; Jacob 1:7; Mosíah 4:20, 14:10,
+  15:10, 27:21, 27:30; Alma 11:40). All image-confirmed. librodm.txt vs
+  _transcribed: 40 lines. Editor asked whether their eyes are needed:
+  no -- every change was confirmed on the image by Claude. Mosíah 11:12
+  "tan elevada que,desde": editor ruled the hairline a stray mark (no comma).
+
+- **2026-12-31**: Language read batch 3 (2 Nefi 1-11). Slip fixed in
+  librodm.txt: 2 Nefi 11:7 "creación." (period lost at the page break;
+  backup workspace/librodm_backup_20261230f.txt; viewer rebuilt; 41 lines
+  differ from _transcribed). 12 candidates; 1886 settled 5, the editor
+  read 1946 for the rest; 2 Nefi 6:9 dropped. Editor's CORDE queries on
+  "tallar" (only pre-1500 Aragonese/translated texts use it for "cut";
+  never "cut off from") -> new FAMILIA "tallar" por "talar" (log line
+  124, Familias row 30, 21 Errores rows; 1946 "talados"; _cleaned
+  "talar"). Logged 6 single entries + 4 family instances (2:10, 2:24, 8:4,
+  10:2, with AMPLIACIÓN notes); log 1,337 lines, Errores 2,323 rows
+  (backups ..._backup_20261231a/b). Editor's principle: where 1886, 1920
+  and 1946 agree, lean to keep the reading in _cleaned unless there is a
+  good reason. add_log_entries.py now stamps today's date. Next: 2 Nefi 12.
+
+- **2026-12-31**: Language read batch 4 (2 Nefi 12-27). Slip fixed in
+  librodm.txt: 2 Nefi 20:14 "ó piase" (print has lowercase "ó"; backup
+  workspace/librodm_backup_20261231a.txt; viewer rebuilt; 42 lines differ
+  from _transcribed). 16 entries logged (7 exclusive to 1920, settled by
+  1886: 13:2, 13:5 "se frotará" for "se portará", 14:3, 15:2 "dío", 18:11,
+  18:19, 24:12 "mañana¡"; 9 shared, 1946 read by the editor: 14:5, 15:4,
+  18:10 "desecho" (1946 keeps), 24:4 "dirás;" (1946 keeps), 25:6, 25:27,
+  27:13, 27:15 x2). Log 1,353 lines, Errores 2,339 rows (backups
+  ..._backup_20261231c). Next: 2 Nefi 28.
+
+- **2026-12-31**: Language read batch 5 (2 Nefi 28 - Jacob 6). No
+  slips. 23 entries logged (8 exclusive to 1920, settled by 1886: 2 Nefi
+  28:23 comma, 30:9 "para los mansos", 30:18 "demonstradas" (own row now),
+  Jacob 4:4 "los hemos", 4:13 "aqui", 5:7 x2, 5:64 "éstos"; 15 shared,
+  1946 read by the editor -- 2 Nefi 28:23 "se les está preparado" and
+  Jacob 6:1 "debe" kept by 1946, the rest corrected). Log 1,376 lines,
+  Errores 2,362 rows (backups ..._backup_20261231d). Then, at the
+  editor's ruling: Jacob 1:9/11/14 "reinos de los reyes" logged lean-keep
+  (modern "reinados"), and new FAMILIA "como" sin tilde en interrogativa
+  indirecta (log line 125, Familias row 31, 33 rows; 1946 mixed: 2
+  corrige, 2 reescribe, 1 igual). Log 1,380 lines, Errores 2,398 rows,
+  Familias 36 (backups ..._20261231e/f). Idle compaction turned off in ~/.claude/settings.json
+  at the editor's request. Next: Jacob 7.
+
+- **2026-12-31**: Language read batch 6 (Jacob 7 - Mosíah 6). No slips.
+  Logged Jacob 7:17 "se había reunida" (participle family, AMPLIACIÓN)
+  and 20 single entries: 7 exclusive to 1920 (Enós 1:4 "clame", Omni
+  1:10, 1:11 "está escrita", 1:17 "le descubrió", 1:30 "se fue",
+  Palabras 1:2; P no informa) and 13 shared, 1946 read by the editor
+  (10 corrected/rewritten; Jarom 1:12 and Mosíah 6:1 "de que", Mosíah
+  4:19 "dependemos sobre" kept). Editor's _cleaned leanings (rules to be
+  discussed after the review): only simple spelling/grammar fixes from
+  1946, never its rewordings; keep 1886=1920=1946 readings unless
+  glaring. Log 1,400 lines, Errores 2,419 rows (backups
+  ..._backup_20261231g). Next: Mosíah 7.
+
+- **2026-12-31**: Language read batch 7 (Mosíah 7-18). Slip fixed in
+  librodm.txt: Mosíah 7:33 "Él entonces" (accent confirmed by pixel
+  measurement; 43 lines now differ from _transcribed; viewer rebuilt).
+  New FAMILIA "de que" sobrante (dequeísmo): log line 126, 24 rows; the
+  single entries 2 Nefi 9:7, Jarom 1:12, Mosíah 6:1 folded into it.
+  Mosíah 17:2 added to the "para que" + futuro family. 16 single entries
+  (4 exclusive, 12 shared with the editor's 1946 readings). Log 1,414
+  lines, Errores 2,457 rows, Familias 37 (backups ..._20261231h/i).
+  Next: Mosíah 19.
+
+- **2026-12-31**: Errors log cleanup: the Alma 10:28 entry, split over
+  three lines (521-523), joined into one; Errores column O and Familias
+  column A shifted -2 after it (backup ..._backup_20261231j); the
+  workbook-vs-log check is now fully clean. Log 1,412 lines. "de que"
+  family 1946 samples recorded (2 corrige, 2 reescribe, 1 mantiene ->
+  mixto).
+
+- **2026-12-31**: Language read batch 8 (Mosíah 19-29). Slip fixed in
+  librodm.txt: Mosíah 29:14 "iniquidad ." -> "iniquidad." (44 lines now
+  differ from _transcribed; viewer rebuilt). 22 single entries logged at
+  the editor's instruction: 7 exclusive to 1920 (P no informa) and 15
+  shared, 1946 read by the editor (9 corregido, 2 reescribe, 4 igual que
+  1920 with the lean-keep comment in T). Log 1,434 lines, Errores 2,479
+  rows (backups ..._backup_20261231k). Next: Alma 1.
+
+- **2026-12-31**: Language read batch 9 (Alma 1-9). No slips. Three
+  more instances of the "como" family (Mosíah 22:1, Alma 8:17, 9:8; now
+  37 cases) and 18 single entries: 2 exclusive to 1920 (Alma 1:26
+  "iguales" dropped, 8:29 final comma) and 16 shared, 1946 read by the
+  editor (10 corregido, incl. 9:8 "qué pronto"; 2 reescribe; 4 igual
+  que 1920 with the lean-keep comment). Alma 5:17: 1946 "O ¿imagináis"
+  shows the error is "Os" for "O". Log 1,452 lines, Errores
+  2,500 rows (backups ..._backup_20261231l). Next: Alma 10.
+
+- **2026-12-31**: Language read batch 10 (Alma 10-18). Slips fixed in
+  librodm.txt: Alma 14:5 "fué", 17:10 "diciéndoles:", and 8 verses run
+  onto the previous line restored as their own lines (Omni 1:14, Palabras
+  1:6, Mosíah 2:26, Alma 16:7, 17:25, 25:14, 34:6, 37:38; viewer rebuilt)
+  -- 54 lines now differ from _transcribed. Logged 4 family instances
+  (Alma 14:28 participle, 11:1 and 16:16 mixed passive, 12:20 "de que")
+  and 9 single entries (2 exclusive; 7 shared with the editor's 1946
+  readings: 5 corregido, 1 reescribe, 1 igual). Log 1,461 lines, Errores
+  2,513 rows (backups ..._backup_20261231n). Next: Alma 19.
+
+- **2026-12-31**: Language read batch 11 (Alma 19-28). Slip fixed in
+  librodm.txt: Alma 27:23 "ellos" (55 lines now differ from
+  _transcribed; viewer rebuilt). Logged 3 family instances (Alma 24:1
+  "todas los", 25:15 participle, 22:12 "como") and 16 single entries (3
+  exclusive, incl. 22:1 missing verse number "1."; 13 shared with the
+  editor's 1946 readings: 9 corregido, 2 reescribe, 2 igual). Log 1,477
+  lines, Errores 2,532 rows (backups ..._backup_20261231o). Next: Alma 29.
+
+- **2026-12-31**: Alma 26:11 "rebozando": the editor's CORDE search
+  ("rebozando de" 1 hit, Peru 1902; "rebosando de" 60) added to the log
+  entry; column T replaced with the editor's criterion -- the book uses
+  the verb 4 times with the same meaning, 3 with "s", so _cleaned makes
+  it uniform as "rebosando" although 1886 and 1946 keep the "z"
+  (backup ..._backup_20261231p).
+
+- **2026-12-31**: Language read batch 12 (Alma 29-36). Slip fixed in
+  librodm.txt: Alma 30:53 "me [2421]apareció" (marker glued to "me"; 56
+  lines now differ from _transcribed; viewer rebuilt). Logged 26 single
+  entries (12 exclusive, incl. 3 verse numbers without a space after the
+  period found by a whole-file sweep: 2 Nefi 2:14, 9:42, Alma 32:4; 14
+  shared with the editor's 1946 readings: 9 corregido, 2 reescribe, 3
+  igual; Alma 34:4 "reescribe" filled from the editor's later
+  answer, backup ..._backup_20261231r) and opened FAMILIA "quisiera/desearía
+  que" + futuro de subjuntivo (20 rows). Log 1,504 lines, Errores 2,578
+  rows, Familias 38 (backups ..._backup_20261231q). Next: Alma 37.
+
+- **2026-12-31**: Language read batch 13 (Alma 37-45). No transcription
+  slips (56 lines still differ). Zelo family rebuilt at the editor's
+  request: all 10 uses listed (9 "zelo-", 1 "celo-"), 4 missing rows
+  added (Mosíah 13:13, Alma 27:27, 27:30, 37:20; 1946 "c" in all), CORDE
+  note ("zeloso" 410 / "celoso" 2542; "Dios zeloso" only 1508-1625,
+  "Dios celoso" in Reina-Valera 1909); decision deferred to step (3).
+  Logged 19 single entries (1 exclusive; 18 shared with the editor's 1946
+  readings: 13 corregido, 3 reescribe, 2 igual) and 4 family instances
+  (42:19 quién, 40:21 para que, 41:3 de que, 44:18 -mente). Log 1,523
+  lines, Errores 2,605 rows (backups ..._backup_20261231s/t/u). Next:
+  Alma 46.
+
+- **2027-01-01**: Language read batch 14 (Alma 46-53). No transcription
+  slips (56 lines still differ). Logged 20 single entries (3 exclusive,
+  incl. 49:4 verse number without period and 50:25 "respeto del"; 17
+  shared with the editor's 1946 readings: 11 corregido, 3 reescribe, 3
+  igual -- 46:12 "una asta" with the editor's CORDE note) and 3 family
+  instances (46:7 aún, 49:7 -mente, 52:1 a seventh "hé aquí"). Log 1,543
+  lines, Errores 2,628 rows (backups ..._backup_20270101a). Next: Alma 54.
+
+- **2027-01-01**: Language read batch 15 (Alma 54-61). No transcription
+  slips (56 lines still differ). Opened FAMILIA "intentar á" +
+  infinitivo at the editor's request: 9 uses in 8 verses (Alma 49:19,
+  50:5, 52:34, 54:13 twice, 55:29, 55:30, Helamán 15:2, Éther 13:22), all
+  shared with 1886; the 3 batch-14 singles absorbed with their 1946
+  answers; without "á" 4 times (2 Nefi 1:24, Alma 49:20, Helamán 5:29,
+  Éther 15:28) and Helamán 5:32 "intentéis más de matar". CORDE (editor):
+  attested 1548, c1550, 1811; the editor notes "intentar" + infinitive is
+  rare in CORDE overall. Step (3) decision: translators' usage vs modern.
+  1946 drops "á" in 54:13, 55:29, 55:30 too.
+  Logged 9 single entries, all shared (1946: 6 corregido incl. 56:39 "cayesen", 3 igual que
+  1920 -- 56:12, 56:43, 61:7 "desafiados") and
+  1 family instance (58:15 -mente). Not logged: 61:5 "refugiado al país"
+  (CORDE, editor: in use 1723-1874). Log 1,550 lines, Errores 2,643
+  rows, Familias 39 (backups ..._backup_20270101b/c). Next: Alma 62.
+
+- **2027-01-01**: Language read batch 16 (Alma 62 - Helamán 7). No
+  transcription slips (56 lines still differ). Logged 13 single entries:
+  4 exclusive to 1920 (Alma 62:14 "resueltos de", Helamán 1:0 "de os
+  Lamanitas", 5:2 "Siendo que como", 7:21 "todas clases de"; 1946 from the
+  editor's later answer: 62:14 "resueltos a arrojar" and 1:0 "de Los
+  Lamanitas" corregido, 5:2 "Siendo que, como" and 7:21 "a todas clases
+  de" igual que 1920) and 9 shared with the editor's 1946 readings (6 corregido:
+  Alma 62:25 "cerca de las playas", Helamán 1:7 "atraerse", 2:11
+  "apercibió que", 3:7 "no había", 4:11 "profesaban pertenecer", 5:23
+  "estuviesen"; 3 igual que 1920: 2:3 "asecho", 6:2 "se les había dado",
+  7:7 "Oh, que no hubiese yo vivido" -- literally the opposite wish).
+  Family rows: "como" +4 (Alma 62:50, Helamán 2:13, 4:24, 7:16), "él" +6
+  rows for verses already listed without rows (Helamán 3:3, 6:8, 6:9,
+  6:10 2x, 6:28, 6:29; all exclusive), "intentar á" + Helamán 5:32
+  "intentéis más de matar" (1946 corrige; now 10 uses). Log 1,563
+  lines, Errores 2,667 rows, Familias 39 (backups
+  ..._backup_20270101f/g). Next: Helamán 8.
+
