@@ -167,10 +167,12 @@ state — earlier entries may have been reversed.
   instances; batch 15 = Alma 54-61: 9 more + 1 family instance + new FAMILIA "intentar á" +
   infinitivo (9 uses, 8 rows, absorbing 3 batch-14 singles; CORDE: attested 1548-1811); batch 16 =
   Alma 62 - Helamán 7: 13 more + 11 family rows (4 como, 6 él, Helamán 5:32 "intentéis
-  más de") -- Errores 2,667 rows, ranges to 2668, log 1,563 lines, Familias 39; editor's
+  más de"); batch 17 = Helamán 8 - III Nefi 1: 14 more + 13 family rows (2 como, 10
+  él, 1 -mente); batch 18 = III Nefi 2-12: 9 more + 6 family rows (4 él, 2 -mente); column U
+  refreshed (211 U + 3 Familias J) -- Errores 2,709 rows, ranges to 2710, log 1,586 lines, Familias 39; editor's
   _cleaned leanings (rules to be discussed after the review): only
   simple spelling/grammar fixes from 1946, never its rewordings; keep
-  1886=1920=1946 readings unless glaring; next: Helamán 8).
+  1886=1920=1946 readings unless glaring; next: III Nefi 13).
   It exposed a blind spot in the three-way OCR check (missing words never
   flagged): `workspace/word_gap_check.py` found 10 dropped words, all
   restored in librodm.txt; batch 2 found 6 more slips (dropped colons /

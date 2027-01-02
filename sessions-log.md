@@ -11327,3 +11327,39 @@ instead:
   lines, Errores 2,667 rows, Familias 39 (backups
   ..._backup_20270101f/g). Next: Helamán 8.
 
+- **2027-01-01**: Language read batch 17 (Helamán 8 - III Nefi 1). No
+  transcription slips. Helamán 8:2 "2." briefly changed to "2:" by
+  Claude from a 4x zoom and reverted at the editor's ruling (the upper
+  dot is a speck; Google OCR and 1886 read "2."); 56 lines still differ.
+  Editor's method recorded in memory: 2-3x zoom beside known typeset
+  marks. Logged 14 single entries: 3 exclusive to 1920 (13:24 comma
+  after "desecháis", 14:2 "les dijo." for colon, 16:1 "no se negaron ...
+  bautizados al Señor"; P no informa) and 11 shared with the editor's
+  1946 readings (7 corregido: 8:5 drops the "¿", 9:30 "qué", 10:7 "sea
+  sellado ... sea soltado", 13:19 "si no es", 14:3 "fuese", III Nefi 1:3
+  "supiera", 1:25 "cumpliera ... cumpliese"; 2 reescribe: 11:4, 14:29;
+  2 igual: 11:24 "habiéndose tomado", 13:6 "se le espera"). Family rows:
+  "como" 8:2 (1946 reescribe), 8:11 (igual); "él" 10 rows / 11 uses
+  already listed without rows (8:16, 8:18, 8:27 with 1946 "el que"
+  readings); -mente 11:37 (1946 "rápidamente"). Found: 11 older
+  families have rows whose column U holds an earlier text of the family
+  line (pre-existing, cosmetic; offered to refresh). Log 1,577 lines,
+  Errores 2,694 rows, Familias 39 (backups ..._backup_20270101i/j).
+  Next: III Nefi 2.
+
+- **2027-01-01**: Column U refresh (editor's OK): 211 Errores U cells in
+  11 families and 3 Familias J cells set to the current family log line
+  (backup ..._backup_20270101k). Language read batch 18 (III Nefi
+  2-12). No transcription slips. Logged 9 singles, all with the editor's
+  1946 readings (corregido): 3:5 "creáis" (exclusive to 1920; 1946
+  "creéis"), 4:19 "por su sostén, excepto
+  que fuere", 5:5 "los que se les encontraron", 6:5 "impidiera de
+  prosperar", 6:30 "á fin de que ... fuere", 7:5 "sin que se hubiese",
+  11:35 "le visitará", 12:1 "creéis ... bautizaréis", 12:31 "que la dé".
+  Family rows: "él" 2:15, 11:8, 11:40, 12:22 (exclusive; 1946 "el");
+  -mente 6:20 (1946 "intrépidamente"), 6:23 (1946 pending). Log 1,586
+  lines, Errores 2,709 rows, Familias 39 (backup ..._backup_20270101l).
+  Follow-up: 3:5 1946 = "creéis" (confirmed), 6:23 "intrépidamente",
+  5:5 and 12:1 P -> reescribe; 51 empty U cells ("haber" family) and
+  column I of 8 footnote/otro rows filled (backup ..._m).
+  Next: III Nefi 13.

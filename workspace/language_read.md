@@ -582,4 +582,70 @@ manera" 3:25, "á menos que (no)", "fueren cuales fuesen" 6:21, 6:31
 "había obtenido" (1886 "ha").
 Log 1,563 lines; Errores 2,667 rows (ranges to 2668); Familias 39.
 
-**Next batch starts at: Helamán 8**
+**Next batch starts at: Helamán 8** (done below)
+
+## Batch 17 -- Helamán 8 - III Nefi 1 (2027-01-01)
+Range: Helamán 8 .. III Nefi 1 (10 chapters, 62,619 chars). No transcription
+slips. Helamán 8:2 "2." was changed to "2:" from a 4x zoom and reverted
+at the editor's ruling: the upper dot is a speck (Google OCR and 1886
+"2."). Editor's method: zoom 2-3x and compare with known typeset dots.
+- 14 singles (workspace/lr/make_log_batch17.py, fill_batch17_pq.py):
+  exclusive to 1920 (P no informa): 13:24 "desecháis, á los profetas",
+  14:2 "les dijo. He aquí" (1886 colon), 16:1 "no se negaron, deseando
+  ser bautizados al Señor" (1886 "no los negaron ... para el Señor").
+  Shared, 1946 corregido: 8:5 (question closed with a period; 1946
+  drops the "¿"), 9:30 "no sabrá qué", 10:7 "sea sellado ... sea
+  soltado", 13:19 "si no es un hombre", 14:3 "como si fuese de día",
+  III Nefi 1:3 "supiera adónde", 1:25 "que se cumpliera ... que se
+  cumpliese"; reescribe 11:4 "oh Señor, permite que venga una hambre",
+  14:29 "y que quienquiera que no crea, sobre él viene un justo
+  castigo"; igual que 1920 (T lean-keep) 11:24 "habiéndose tomado el
+  nombre", 13:6 "se le espera".
+- Family rows (add_batch17_family.py): "como" 8:2 (1946 "y le oís
+  vilipendiar a este pueblo", reescribe), 8:11 (1946 "como", igual);
+  "él" 8:16, 8:18, 8:27 (1946 "el que"), 11:21, 13:18, 14:4, 14:8, 14:30
+  (2x), 16:10, 16:21; -mente 11:37 (1946 "así rápidamente").
+Not raised: "ahullar", "es muerto" 9:2, "respectivamente á" 8:13,
+"esforzándose ... á traer" 15:6, "impedirles que no creyeran" III Nefi
+1:22, "no fuere que ... pecaren" 15:9, "vero" 15:13.
+Log 1,577 lines; Errores 2,694 rows (ranges to 2695); Familias 39.
+
+**Next batch starts at: III Nefi 2** (done below)
+
+Column U refresh (2027-01-01, editor's OK): 211 Errores rows in 11
+families held an earlier text of their family line in column U, and 3
+Familias J cells likewise; all set to the current log line (backup
+..._backup_20270101k; no other cell changed). Still open: 51 rows of
+the "haber" family (log line 108) have column U empty (pre-existing).
+
+## Batch 18 -- III Nefi 2 - 12 (2027-01-01)
+Range: III Nefi 2 .. III Nefi 12 (11 chapters, 62,875 chars). No
+transcription slips. Verse numbers without a period at 5:18, 6:9, 9:11
+confirmed at 2.5x (already logged), as were "podermos", "ásí",
+"vientiocho".
+- 9 singles (workspace/lr/make_log_batch18.py, fill_batch18_pq.py), all
+  with the editor's 1946 readings, P corregido: 3:5 "en lo que creáis
+  ser justo" (exclusive to 1920: 1886 "lo que vosotros suponeis que es";
+  1946 "que creéis ser justo", confirmed), 4:19 "por su sostén, excepto que fuere carne" (1946 "para su
+  sostén, excepto que fuese"), 5:5 "todos los que se les encontraron"
+  (1946 "a todos los que encontraron"), 6:5 "impidiera de prosperar",
+  6:30 "á fin de que ... fuere" (1946 "fuese"), 7:5 "sin que se hubiese"
+  (1946 "hubiese"), 11:35 "Él le visitará" (1946 "los"), 12:1 "si creéis
+  ... y os bautizaréis" (1946 "si creyeres ... y os bautizareis"), 12:31
+  "que la dé" (1946 "le dé"). All but 3:5 shared with 1886.
+- Family rows (add_batch18_family.py): "él" III Nefi 2:15, 11:8, 11:40,
+  12:22 (already listed; 1886 "el", exclusive; 1946 "el" in all four);
+  -mente 6:20 (1946 "intrépidamente") and 6:23 "testificado
+  intrepidamente" (missed in the first list; 1946 "intrépidamente").
+Follow-up (editor): 5:5 and 12:1 P changed to "reescribe"; the 51 empty
+U cells of the "haber" family filled with its log line; column I filled
+for 8 footnote/"otro" rows whose correct form the log states (rows 512,
+1642, 1742, 1776, 2526, 2527, 2661, 2663); 20 rows about missing or
+duplicated notes keep I empty (backup ..._backup_20270101m).
+Not raised: "á penas" 7:8, "Lástima me dá" 3:3, "y ni había caza" 4:2,
+4:16 "si les envolvieran ... pudieran", 7:12 "hasta tanto que fueren"
+(looking ahead), 6:22/6:24 "excepto que ... fuere/tuviere" (law stated
+generally), "retaliar".
+Log 1,586 lines; Errores 2,709 rows (ranges to 2710); Familias 39.
+
+**Next batch starts at: III Nefi 13**
