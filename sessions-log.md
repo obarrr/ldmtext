@@ -11363,3 +11363,13 @@ instead:
   5:5 and 12:1 P -> reescribe; 51 empty U cells ("haber" family) and
   column I of 8 footnote/otro rows filled (backup ..._m).
   Next: III Nefi 13.
+
+- **2027-01-01**: Language read batch 19 (III Nefi 13-27). No
+  transcription slips. Logged 12 singles: 1 exclusive to 1920 (20:1
+  comma after "entonces"; P no informa) and 11 shared with the
+  editor's 1946 readings (4 corregido: 13:22-23 "fuere", 15:18, 24:18
+  "no lo sirve", 26:16 "permitido escribirlas"; 5 reescribe: 17:15,
+  26:13, 26:18, 27:23, 27:31; 2 igual: 13:18 "sino que á vuestro
+  Padre", 18:37 "dar al Espíritu Santo"). Family rows: "él" 9 rows /
+  10 uses already listed without rows. Log 1,598 lines, Errores 2,730
+  rows, Familias 39 (backup ..._backup_20270101n). Next: III Nefi 28.

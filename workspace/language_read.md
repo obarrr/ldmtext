@@ -648,4 +648,33 @@ Not raised: "á penas" 7:8, "Lástima me dá" 3:3, "y ni había caza" 4:2,
 generally), "retaliar".
 Log 1,586 lines; Errores 2,709 rows (ranges to 2710); Familias 39.
 
-**Next batch starts at: III Nefi 13**
+**Next batch starts at: III Nefi 13** (done below)
+
+## Batch 19 -- III Nefi 13 - 27 (2027-01-01)
+Range: III Nefi 13 .. III Nefi 27 (15 chapters, 64,480 chars). No
+transcription slips.
+- 12 singles (workspace/lr/make_log_batch19.py, fill_batch19_pq.py):
+  exclusive to 1920 (P no informa): 20:1 "mandó entonces, á la
+  multitud" (comma; Google reads it; 2.5x beside "sucedió,"). Shared,
+  with the editor's 1946 readings: corregido 13:22-23 "si vuestro ojo
+  fuese ... estará" (1946 "fuere"), 15:18 "fuí mandado de no decirles"
+  (1946 "fuí mandado del Padre no decirles más"), 24:18 "y él que no le
+  sirva" (1946 "y el que no lo sirve"), 26:16 "permitido de escribirlas"
+  (1946 "sido permitido escribirlas"); reescribe 17:15 "dan testimonio la
+  multitud que le oyeron" (1946 "y la multitud que le oyó, dió
+  testimonio"), 26:13 "y se les dió" (1946 "y lo dió a ellos"), 26:18
+  "no es permitido de escribir" (1946 "no es lícito escribir"), 27:23
+  "aquéllas que fueran prohibidas" (1946 "las que son prohibidas"),
+  27:31 "quisiera que lo supierais que" (1946 "quisiera que entendieses;
+  porque quiero decir ..."); igual que 1920 (T lean-keep) 13:18 "sino que
+  á vuestro Padre", 18:37 "el poder de dar al Espíritu Santo".
+- Family rows (add_batch19_family.py): "él" 14:8, 14:21, 18:7, 24:18
+  (2x; 1946 "y el que no lo sirve"), 25:6, 26:5, 27:11, 27:17, 27:29
+  (already listed; 1886 "el", exclusive).
+Not raised: "puesque" (87x, house style), "á parte" 24:17, "sentarse
+há" 24:3, accented demonstratives, 18:10 "testifica al Padre, de que",
+15:23 "excepto que fuere" (looking ahead), anacolutha from the English
+(19:4, 20:19).
+Log 1,598 lines; Errores 2,730 rows (ranges to 2731); Familias 39.
+
+**Next batch starts at: III Nefi 28**
